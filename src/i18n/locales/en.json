@@ -1,0 +1,307 @@
+{
+  "app": {
+    "name": "DOCURE",
+    "tagline": "Your Trusted Healthcare Partner"
+  },
+  "nav": {
+    "home": "Home",
+    "doctors": "Doctors",
+    "specialities": "Specialities",
+    "contact": "Contact Us",
+    "login": "Login",
+    "register": "Register",
+    "dashboard": "My Dashboard",
+    "logout": "Logout"
+  },
+  "hero": {
+    "badge": "5K+ Appointments",
+    "rating": "5.0 Ratings",
+    "title": "Discover Health: Find Your Trusted Doctors Today",
+    "searchPlaceholder": "Search doctors, clinics, hospitals, etc.",
+    "location": "Location",
+    "gender": "Gender",
+    "search": "Search",
+    "stats": {
+      "appointments": "Appointments Completed",
+      "patients": "Satisfied Patients"
+    }
+  },
+  "services": {
+    "bookAppointment": "Book Appointment",
+    "talkToDoctors": "Talk to Doctors",
+    "hospitals": "Hospitals & Clinics",
+    "healthcare": "Healthcare",
+    "medicine": "Medicine & Supplies",
+    "labTesting": "Lab Testing",
+    "homeCare": "Home Care"
+  },
+  "specialities": {
+    "title": "Top Specialities",
+    "subtitle": "Highlighting the Care & Support",
+    "doctors": "Doctors"
+  },
+  "doctors": {
+    "featured": "Featured Doctors",
+    "subtitle": "Our Highlighted Doctors",
+    "specialty": "Specialty",
+    "consultationFees": "Consultation Fees",
+    "bookNow": "Book Now",
+    "viewProfile": "View Profile",
+    "availableToday": "Available Today",
+    "rating": "Rating",
+    "votes": "Votes",
+    "patientsTreated": "Patients Treated",
+    "feedback": "Feedback",
+    "about": "About",
+    "services": "Offered Services",
+    "gallery": "Gallery",
+    "reviews": "Reviews",
+    "addFeedback": "Add Feedback",
+    "bookAppointment": "Book Appointment",
+    "addToFavourites": "Add to favourites",
+    "clinic": "Clinic",
+    "location": "Location",
+    "availability": "Availability"
+  },
+  "doctorNames": {
+    "sumitMourya": "Sumit Mourya",
+    "johnWilliam": "Dr John William",
+    "rubyPerrin": "Dr Ruby Perrin",
+    "darrenElder": "Darren Elder",
+    "olgaBarlow": "Dr Olga Barlow",
+    "sofiaBrient": "Dr Sofia Brient",
+    "paulRichard": "Dr Paul Richard"
+  },
+  "specialtyNames": {
+    "cardiologist": "Cardiologist",
+    "dentist": "Dentist",
+    "neurology": "Neurology",
+    "orthopedic": "Orthopedic",
+    "urology": "Urology",
+    "ophthalmology": "Ophthalmology"
+  },
+  "whyChooseUs": {
+    "badge": "Compelling Reasons to Choose",
+    "title": "Why Choose Us",
+    "followUp": {
+      "title": "Follow-Up Care",
+      "description": "We ensure continuity of care through regular follow-ups and communication, helping you stay on track with health goals."
+    },
+    "patientCentered": {
+      "title": "Patient-Centered Approach",
+      "description": "We prioritize your comfort and preferences, tailoring our services to meet your individual needs and Care from Our Experts."
+    },
+    "convenient": {
+      "title": "Convenient Access",
+      "description": "Easily book appointments online or through our dedicated customer service team, with flexible hours to fit your schedule."
+    }
+  },
+  "whyBookWithUs": {
+    "badge": "Why Book With Us",
+    "title": "We are committed to understanding your unique needs and delivering care",
+    "subtitle": "As a trusted healthcare provider in our community, we are passionate about promoting health and wellness beyond the clinic.",
+    "vision": "Our Vision",
+    "mission": "Our Mission",
+    "visionText": "We envision a community where everyone has access to high-quality healthcare and the resources they need to lead healthy, fulfilling lives.",
+    "missionText": "Our mission is to connect patients with the best healthcare providers, making quality medical care accessible, affordable, and convenient for everyone.",
+    "features": {
+      "search": {
+        "title": "Search For Doctors",
+        "description": "Search for a doctor based on specialization, location, or availability for your Treatments."
+      },
+      "profile": {
+        "title": "Check Doctor Profile",
+        "description": "Explore detailed doctor profiles on our platform to make informed healthcare decisions."
+      },
+      "schedule": {
+        "title": "Schedule Appointment",
+        "description": "After choose your preferred doctor, select a convenient time slot, & confirm your appointment."
+      },
+      "solution": {
+        "title": "Get Your Solution",
+        "description": "Discuss your health concerns with the doctor and receive the personalized advice & with solution."
+      }
+    }
+  },
+  "testimonials": {
+    "badge": "Testimonials",
+    "title": "15k Users Trust Doccure Worldwide"
+  },
+  "stats": {
+    "doctors": "Doctors Available",
+    "specialities": "Specialities",
+    "bookings": "Bookings Done",
+    "hospitals": "Hospitals & Clinic",
+    "labTests": "Lab Tests Available"
+  },
+  "trusted": {
+    "title": "Trusted by 5+ million people at companies like"
+  },
+  "faq": {
+    "badge": "Get Your Answer",
+    "title": "Frequently Asked Questions",
+    "q1": "How do I book an appointment with a doctor?",
+    "a1": "Simply visit our website and log in or create an account. Search for a doctor based on specialization, location, or availability & confirm your booking.",
+    "q2": "Can I request a specific doctor when booking my appointment?",
+    "a2": "Yes, you can search for and select a specific doctor when booking your appointment. Our platform allows you to view doctor profiles and choose the one that best fits your needs.",
+    "q3": "What should I do if I need to cancel or reschedule my appointment?",
+    "a3": "You can cancel or reschedule your appointment through your account dashboard. Please note that cancellations should be made at least 24 hours in advance to avoid any cancellation fees.",
+    "q4": "What if I'm running late for my appointment?",
+    "a4": "If you're running late, please contact the clinic directly as soon as possible. They will advise you on whether they can still accommodate your appointment or if you need to reschedule.",
+    "q5": "Can I book appointments for family members or dependents?",
+    "a5": "Yes, you can book appointments for family members through your account. Simply add their information to your profile and select them when making the appointment."
+  },
+  "appDownload": {
+    "title": "Download the Doccure App today!",
+    "subtitle": "To download an app related to a doctor or medical services, you would typically visit the app store on your device.",
+    "googlePlay": "Google Play",
+    "appStore": "App Store"
+  },
+  "blog": {
+    "badge": "Recent Blogs",
+    "title": "Stay Updated With Our Latest Articles",
+    "viewAll": "View All Articles"
+  },
+  "cta": {
+    "title": "Working for Your Better Health.",
+    "support": "Customer Support",
+    "email": "Drop Us an Email"
+  },
+  "footer": {
+    "documentation": "Documentation",
+    "treatments": "Treatments",
+    "specialities": "Specialities",
+    "utilities": "Utilities",
+    "newsletter": {
+      "title": "Newsletter",
+      "subtitle": "Subscribe & Stay Updated from the Doccure",
+      "placeholder": "Enter Email"
+    },
+    "connect": "Connect With Us",
+    "copyright": "© 2026 Doccure. All rights reserved.",
+    "terms": "Terms and Conditions",
+    "privacy": "Privacy Policy"
+  },
+  "login": {
+    "title": "Login",
+    "subtitle": "Doctor/Patient/Staff Login",
+    "username": "Username",
+    "password": "Password",
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot password?",
+    "loginButton": "Login",
+    "noAccount": "Don't have an account?",
+    "register": "Register",
+    "demo": {
+      "title": "Demo Login",
+      "clinic": "Clinic",
+      "doctor": "Doctor",
+      "patient": "Patient",
+      "staff": "Staff"
+    }
+  },
+  "register": {
+    "title": "Register",
+    "subtitle": "Doctor/Patient Register",
+    "clinicDoctor": "Clinic / Doctor",
+    "patient": "Patient",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "username": "Username",
+    "email": "Email",
+    "location": "Location",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "displayName": "Display Name",
+    "terms": "Please Read The Terms & Conditions",
+    "signupButton": "SIGNUP",
+    "hasAccount": "Already Have an Account?",
+    "login": "Login Now"
+  },
+  "searchDoctors": {
+    "title": "Search Doctors",
+    "filter": {
+      "title": "Search Filter",
+      "searchPlaceholder": "Search doctors, clinics, etc.",
+      "location": "Location",
+      "gender": "Gender",
+      "specialist": "Specialist",
+      "searchButton": "SEARCH"
+    }
+  },
+  "appointment": {
+    "title": "Book Appointment",
+    "selectDate": "Select Date",
+    "selectTime": "Select Time Slot",
+    "patientInfo": "Patient Information",
+    "name": "Full Name",
+    "phone": "Phone Number",
+    "email": "Email Address",
+    "reason": "Reason for Visit",
+    "notes": "Additional Notes",
+    "bookButton": "Confirm Booking",
+    "success": "Appointment Booked Successfully!",
+    "successMessage": "Your appointment has been scheduled. You will receive a confirmation shortly.",
+    "viewAppointments": "View My Appointments",
+    "backToDoctor": "Back to Doctor Profile",
+    "morning": "Morning",
+    "afternoon": "Afternoon",
+    "evening": "Evening"
+  },
+  "dashboard": {
+    "title": "My Dashboard",
+    "welcome": "Welcome back",
+    "upcoming": "Upcoming Appointments",
+    "past": "Past Appointments",
+    "noAppointments": "No appointments found",
+    "bookFirst": "Book your first appointment",
+    "status": {
+      "pending": "Pending",
+      "confirmed": "Confirmed",
+      "completed": "Completed",
+      "cancelled": "Cancelled",
+      "noShow": "No Show"
+    },
+    "details": {
+      "doctor": "Doctor",
+      "date": "Date",
+      "time": "Time",
+      "location": "Location",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "cancel": "Cancel Appointment",
+    "reschedule": "Reschedule",
+    "viewDetails": "View Details"
+  },
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "tryAgain": "Try Again",
+    "required": "Required",
+    "optional": "Optional",
+    "select": "Select",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "next": "Next",
+    "previous": "Previous",
+    "back": "Back",
+    "continue": "Continue",
+    "submit": "Submit",
+    "success": "Success",
+    "warning": "Warning",
+    "info": "Info"
+  },
+  "language": {
+    "title": "Language",
+    "english": "English",
+    "bangla": "বাংলা"
+  }
+}
